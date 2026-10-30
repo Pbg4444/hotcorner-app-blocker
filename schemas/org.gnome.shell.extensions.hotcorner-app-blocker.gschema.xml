@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.hotcorner-app-blocker"
+          path="/org/gnome/shell/extensions/hotcorner-app-blocker/">
+    <key name="blocked-apps" type="as">
+      <default>[]</default>
+      <summary>Blocked apps</summary>
+      <description>Apps for which hot corners are blocked while they are focused. Each entry is matched against the app's desktop ID (with or without .desktop), its name, or the window's WM class, case-insensitively.</description>
+    </key>
+    <key name="allowed-actions" type="as">
+      <default>[]</default>
+      <summary>Allowed hot corner actions</summary>
+      <description>CHC-E action IDs (for example 'volume-up') that keep working while a blocked app is focused. Every other hot corner action is blocked. Empty blocks everything.</description>
+    </key>
+  </schema>
+</schemalist>

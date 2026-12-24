@@ -2,6 +2,7 @@
   "name": "Hot Corner App Blocker",
   "description": "Stops the hot corner actions from firing while certain apps are focused. Works with CHC-E and the stock GNOME hot corner.",
   "uuid": "hotcorner-app-blocker@pbg4444",
-  "shell-version": ["50"],
-  "settings-schema": "org.gnome.shell.extensions.hotcorner-app-blocker"
+  "shell-version": ["50", "51"],
+  "settings-schema": "org.gnome.shell.extensions.hotcorner-app-blocker",
+  "url": "https://github.com/Pbg4444/hotcorner-app-blocker"
 }
